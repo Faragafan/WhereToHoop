@@ -9546,19 +9546,19 @@
           {
             "time_slot": "1:00 PM",
             "time_24h": "13:00",
-            "available": 2,
+            "available": 1,
             "max_slots": 6
           },
           {
             "time_slot": "2:00 PM",
             "time_24h": "14:00",
-            "available": 2,
+            "available": 1,
             "max_slots": 6
           },
           {
             "time_slot": "3:00 PM",
             "time_24h": "15:00",
-            "available": 6,
+            "available": 5,
             "max_slots": 6
           },
           {
@@ -12357,22 +12357,6 @@
         ]
       }
     },
-    "statesports": {
-      "name": "MSAC",
-      "location": "Albert Park",
-      "latitude": -37.8431,
-      "longitude": 144.96139,
-      "days": {
-        "2026-12-15": [],
-        "2026-12-16": [],
-        "2026-12-17": [],
-        "2026-12-18": [],
-        "2026-12-19": [],
-        "2026-12-20": [],
-        "2026-12-21": [],
-        "2026-12-22": []
-      }
-    },
     "latrobe": {
       "name": "La Trobe Sports Park",
       "location": "Bundoora",
@@ -14745,6 +14729,22 @@
             "max_slots": 6
           }
         ]
+      }
+    },
+    "statesports": {
+      "name": "MSAC",
+      "location": "Albert Park",
+      "latitude": -37.8431,
+      "longitude": 144.96139,
+      "days": {
+        "2026-12-15": [],
+        "2026-12-16": [],
+        "2026-12-17": [],
+        "2026-12-18": [],
+        "2026-12-19": [],
+        "2026-12-20": [],
+        "2026-12-21": [],
+        "2026-12-22": []
       }
     },
     "stonnington": {
@@ -17966,5 +17966,5 @@
       }
     }
   },
-  "last_updated": "2026-12-15T21:29:11.501373+11:00"
+  "last_updated": "2026-12-15T22:02:28.830596+11:00"
 }
